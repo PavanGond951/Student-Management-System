@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.form-container, .filter-box {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+input, select {
+  padding: 8px;
+  width: 180px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  background: #007bff;
+}
+
+button.edit {
+  background: green;
+}
+
+button.delete {
+  background: red;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+canvas {
+  margin-top: 30px;
+  background: white;
+  padding: 10px;
+}

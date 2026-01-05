@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Management System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>Student Management System</h1>
+
+<div class="form-container">
+  <input type="hidden" id="editIndex">
+
+  <input type="text" id="name" placeholder="Student Name">
+  <input type="email" id="email" placeholder="Email">
+  <input type="text" id="mobile" placeholder="Mobile (10 digits)">
+
+  <select id="course">
+    <option value="">Select Course</option>
+    <option value="Computer Science">Computer Science</option>
+    <option value="Mechanical">Mechanical</option>
+    <option value="Civil">Civil</option>
+    <option value="AIML">AIML</option>
+    <option value="AIDS">AIDS</option>
+    <option value="E&C">E&C</option>
+  </select>
+
+  <input type="number" id="marks" placeholder="Marks (0-100)">
+  <button onclick="saveStudent()">Save Student</button>
+</div>
+
+<div class="filter-box">
+  <select id="courseFilter" onchange="filterByCourse()">
+    <option value="">All Courses</option>
+    <option value="Computer Science">Computer Science</option>
+    <option value="Mechanical">Mechanical</option>
+    <option value="Civil">Civil</option>
+    <option value="AIML">AIML</option>
+    <option value="AIDS">AIDS</option>
+    <option value="E&C">E&C</option>
+  </select>
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Course</th>
+      <th>Marks</th>
+      <th>Grade</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="studentTable"></tbody>
+</table>
+
+<canvas id="courseChart"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
